@@ -1,0 +1,988 @@
+{"id": "X00016469622", "image_path": "images/X00016469622.png", "fields": {"vendor": "YONGFATT ENTERPRISE", "date": "25/12/2018", "total": "80.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X00016469623", "image_path": "images/X00016469623.png", "fields": {"vendor": "MR D.I.Y. (M) SDN BHD", "date": "18-11-18", "total": "30.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X00016469670", "image_path": "images/X00016469670.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X00016469671", "image_path": "images/X00016469671.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X00016469672", "image_path": "images/X00016469672.png", "fields": {"vendor": "SOON HUAT MACHINERY ENTERPRISE", "date": "11/01/2019", "total": "327.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005200938", "image_path": "images/X51005200938.png", "fields": {"vendor": "PERNIAGAAN ZHENG HUI", "date": "12/02/2018", "total": "112.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005230617", "image_path": "images/X51005230617.png", "fields": {"vendor": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "18/01/2018", "total": "26.60"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005230621", "image_path": "images/X51005230621.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005230648", "image_path": "images/X51005230648.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005230659", "image_path": "images/X51005230659.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005255805", "image_path": "images/X51005255805.png", "fields": {"vendor": "SAM SAM TRADING CO", "date": "29-12-2017", "total": "14.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005268200", "image_path": "images/X51005268200.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "15/06/2017", "total": "15.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005268262", "image_path": "images/X51005268262.png", "fields": {"vendor": "HOME MASTER HARDWARE & ELECTRICAL", "date": "22/12/2017", "total": "15.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005268400", "image_path": "images/X51005268400.png", "fields": {"vendor": "RESTORAN HASSANBISTRO", "date": "12/28/2017", "total": "15.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005268472", "image_path": "images/X51005268472.png", "fields": {"vendor": "ASIA MART", "date": "22/12/2017", "total": "32.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005301659", "image_path": "images/X51005301659.png", "fields": {"vendor": "HOME MASTER HARDWARE & ELECTRICAL", "date": "22/12/2017", "total": "15.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005301661", "image_path": "images/X51005301661.png", "fields": {"vendor": "LIGHTROOM GALLERY SDN BHD", "date": "20/12/2017", "total": "73.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005301666", "image_path": "images/X51005301666.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005301667", "image_path": "images/X51005301667.png", "fields": {"vendor": "LIGHTROOM GALLERY SDN BHD", "date": "20/11/2017", "total": "39.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005303661", "image_path": "images/X51005303661.png", "fields": {"vendor": "LIGHTROOM GALLERY SDN BHD", "date": "20/12/2017", "total": "73.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005306399", "image_path": "images/X51005306399.png", "fields": {"vendor": "SHELL ISNI PETRO TRADING", "date": "18/03/18", "total": "86.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005337867", "image_path": "images/X51005337867.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005361895", "image_path": "images/X51005361895.png", "fields": {"vendor": "FUYI MINI MARKET", "date": "25/01/2018", "total": "9.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005361897", "image_path": "images/X51005361897.png", "fields": {"vendor": "TEO HENG STATIONERY & BOOKS", "date": "17/01/2018", "total": "27.55"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005361900", "image_path": "images/X51005361900.png", "fields": {"vendor": "TEO HENG STATIONERY & BOOKS", "date": "23/01/2018", "total": "18.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005361906", "image_path": "images/X51005361906.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005361907", "image_path": "images/X51005361907.png", "fields": {"vendor": "TED HENG STATIONERY & BOOKS", "date": "12/02/2018", "total": "153.35"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005361908", "image_path": "images/X51005361908.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005361912", "image_path": "images/X51005361912.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005361923", "image_path": "images/X51005361923.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005361946", "image_path": "images/X51005361946.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "14-03-18", "total": "37.10"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005361950", "image_path": "images/X51005361950.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "24-01-18", "total": "2.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005365179", "image_path": "images/X51005365179.png", "fields": {"vendor": "C W KHOO HARDWARE SDN BHD", "date": "01-03-18", "total": "21.20"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005365187", "image_path": "images/X51005365187.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433492", "image_path": "images/X51005433492.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "05 MAR 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433494", "image_path": "images/X51005433494.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "06/03/2018", "total": "75.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433518", "image_path": "images/X51005433518.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433522", "image_path": "images/X51005433522.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "10 MAR 2018", "total": ""}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005433541", "image_path": "images/X51005433541.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "14 MAR 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433548", "image_path": "images/X51005433548.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433553", "image_path": "images/X51005433553.png", "fields": {"vendor": "YHM AEON TEBRAU CITY", "date": "11/03/2018", "total": "13.10"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005441398", "image_path": "images/X51005441398.png", "fields": {"vendor": "OWNER BY CASTLE BLUE S/B", "date": "30/03/2018", "total": "189.75"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005441402", "image_path": "images/X51005441402.png", "fields": {"vendor": "THREE STOOGES", "date": "03/03/2018", "total": "174.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005441408", "image_path": "images/X51005441408.png", "fields": {"vendor": "32 PUB & BISTRO OWN BY CNU TRADING", "date": "10-03-2018", "total": "190.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442322", "image_path": "images/X51005442322.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442327", "image_path": "images/X51005442327.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "18 MAR 2018", "total": "$8.60"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005442333", "image_path": "images/X51005442333.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "27 MAR 2018", "total": "$6.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442334", "image_path": "images/X51005442334.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442338", "image_path": "images/X51005442338.png", "fields": {"vendor": "PASAR MINI JIN SENG", "date": "18/03/18", "total": "28.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442341", "image_path": "images/X51005442341.png", "fields": {"vendor": "RESTAURANT SIN DU", "date": "09/03/2018", "total": "170.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442343", "image_path": "images/X51005442343.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442346", "image_path": "images/X51005442346.png", "fields": {"vendor": "PERNIAGAAN ZHENG HUI", "date": "15/03/2018", "total": "8.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442375", "image_path": "images/X51005442375.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442378", "image_path": "images/X51005442378.png", "fields": {"vendor": "PAGOH REST AND SERVICE AREA", "date": "23/03/2018", "total": "10.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442379", "image_path": "images/X51005442379.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "24 MAR 2018", "total": "$9.20"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005442383", "image_path": "images/X51005442383.png", "fields": {"vendor": "CARREFOUR RESTAURANT", "date": "20/03/2018", "total": "13.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442384", "image_path": "images/X51005442384.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "19 MAR 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442388", "image_path": "images/X51005442388.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442394", "image_path": "images/X51005442394.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "30 MAR 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005444033", "image_path": "images/X51005444033.png", "fields": {"vendor": "BENS INDEPENDENT GROCER SDN. BHD", "date": "12/03/18", "total": "77.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005444044", "image_path": "images/X51005444044.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005444045", "image_path": "images/X51005444045.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "19-03-18", "total": "11.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005447832", "image_path": "images/X51005447832.png", "fields": {"vendor": "PETRODELI ENTERPRISE", "date": "26/02/18", "total": "85.54"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005447833", "image_path": "images/X51005447833.png", "fields": {"vendor": "SUN WONG KUT SDN BHD", "date": "21/02/18", "total": "88.17"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005447840", "image_path": "images/X51005447840.png", "fields": {"vendor": "PASARAYA BORONG PINTAR SDN BHD", "date": "14/03/2018", "total": "8.20"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005447850", "image_path": "images/X51005447850.png", "fields": {"vendor": "PASARAYA BORONG PINTAR SDN BHD", "date": "20180304", "total": "3.20"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005447859", "image_path": "images/X51005447859.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005447861", "image_path": "images/X51005447861.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "01/03/18", "total": "49.40"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005453801", "image_path": "images/X51005453801.png", "fields": {"vendor": "GL HANDICRAFT & TAIL ORING", "date": "20/03/2018", "total": "102.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005453802", "image_path": "images/X51005453802.png", "fields": {"vendor": "LIAN HING STATIONERY SDN BHD", "date": "30/03/2018", "total": "159.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005453804", "image_path": "images/X51005453804.png", "fields": {"vendor": "LIAN HING STATIONERY SDN BHD", "date": "27/03/2018", "total": "12.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568827", "image_path": "images/X51005568827.png", "fields": {"vendor": "BANH MI CAFE SDN BHD", "date": "29-10-2017", "total": "23.25"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568855", "image_path": "images/X51005568855.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005568880", "image_path": "images/X51005568880.png", "fields": {"vendor": "MR.D.I.Y(M)SDN BHD", "date": "19-09-17", "total": "15.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568881", "image_path": "images/X51005568881.png", "fields": {"vendor": "HON HWA HARDWARE TRADING", "date": "21/09/2017", "total": "10.40"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005568885", "image_path": "images/X51005568885.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005568887", "image_path": "images/X51005568887.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568889", "image_path": "images/X51005568889.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005568892", "image_path": "images/X51005568892.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568894", "image_path": "images/X51005568894.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568895", "image_path": "images/X51005568895.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568898", "image_path": "images/X51005568898.png", "fields": {"vendor": "VIVOPAC MARKETING SDN BHD", "date": "30/05/2017", "total": "18.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568900", "image_path": "images/X51005568900.png", "fields": {"vendor": "MR. D.I.Y. SDN BHD", "date": "28-12-17", "total": "9.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568913", "image_path": "images/X51005568913.png", "fields": {"vendor": "IKANO HANDEL SDN BHD", "date": "27/07/17", "total": "538.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005587254", "image_path": "images/X51005587254.png", "fields": {"vendor": "TRI SHAAS SDN BHD", "date": "13/03/2017", "total": "5.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005587261", "image_path": "images/X51005587261.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005605284", "image_path": "images/X51005605284.png", "fields": {"vendor": "ADVANCO COMPANY", "date": "23/03/2018", "total": "83.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005605285", "image_path": "images/X51005605285.png", "fields": {"vendor": "AEON CO. (M) BHD.", "date": "22/03/2018", "total": "5.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005605287", "image_path": "images/X51005605287.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005605332", "image_path": "images/X51005605332.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005605334", "image_path": "images/X51005605334.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "29/03/18", "total": "9.65"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663273", "image_path": "images/X51005663273.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "04/12/2017", "total": "47.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663274", "image_path": "images/X51005663274.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005663276", "image_path": "images/X51005663276.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "02/12/2017", "total": "7.42"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663279", "image_path": "images/X51005663279.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "28/12/2017", "total": "148.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663280", "image_path": "images/X51005663280.png", "fields": {"vendor": "T.A.S LEISURE SDN BHD", "date": "30 DEC 17", "total": "102.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663293", "image_path": "images/X51005663293.png", "fields": {"vendor": "SWEET FOREST CAFE", "date": "14-02-2018", "total": "30.30"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005663297", "image_path": "images/X51005663297.png", "fields": {"vendor": "BEYOND BROTHERS HARDWARE", "date": "14/03/2018", "total": "599.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663298", "image_path": "images/X51005663298.png", "fields": {"vendor": "ZAWIAJAYA FOOD N BEVERAGE SDN BHD", "date": "21-03-2018", "total": "48.15"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663300", "image_path": "images/X51005663300.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663301", "image_path": "images/X51005663301.png", "fields": {"vendor": "LIM SENG THO HARDWARE TRADING", "date": "03/02/2018", "total": "7.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663307", "image_path": "images/X51005663307.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663309", "image_path": "images/X51005663309.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663310", "image_path": "images/X51005663310.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663311", "image_path": "images/X51005663311.png", "fields": {"vendor": "LIM SENG THO HARDWARE TRADING", "date": "09/02/2018", "total": "7.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663317", "image_path": "images/X51005663317.png", "fields": {"vendor": "LIM SENG THO HARDWARE TRADING", "date": "29/12/2017", "total": "6.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005663323", "image_path": "images/X51005663323.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663324", "image_path": "images/X51005663324.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "28/12/2017", "total": "465.34"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005675103", "image_path": "images/X51005675103.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005675104", "image_path": "images/X51005675104.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005675914", "image_path": "images/X51005675914.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005676535", "image_path": "images/X51005676535.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005676536", "image_path": "images/X51005676536.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "02/01/2018", "total": "93.07"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676540", "image_path": "images/X51005676540.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "11/01/2018", "total": "116.28"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005676542", "image_path": "images/X51005676542.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676547", "image_path": "images/X51005676547.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "13/01/2018", "total": "12.72"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676549", "image_path": "images/X51005676549.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "02/01/2018", "total": "39.75"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005677328", "image_path": "images/X51005677328.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "12/02/2018", "total": "5.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005677329", "image_path": "images/X51005677329.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "12/02/2018", "total": "270.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005677333", "image_path": "images/X51005677333.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005677336", "image_path": "images/X51005677336.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005677339", "image_path": "images/X51005677339.png", "fields": {"vendor": "BEYOND BROTHERS HARDWARE", "date": "05/02/2018", "total": "63.60"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005684949", "image_path": "images/X51005684949.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005685357", "image_path": "images/X51005685357.png", "fields": {"vendor": "FARMASI MALURI S/B", "date": "02/03/18", "total": "79.35"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005705722", "image_path": "images/X51005705722.png", "fields": {"vendor": "ASO ELECTRICAL TRADING SDN BHD", "date": "27/09/2017", "total": "248.05"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005705759", "image_path": "images/X51005705759.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005705760", "image_path": "images/X51005705760.png", "fields": {"vendor": "TRI SHAAS SDN BHD", "date": "10/08/2017", "total": "21.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005705784", "image_path": "images/X51005705784.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005710963", "image_path": "images/X51005710963.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005711401", "image_path": "images/X51005711401.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "19-03-2018", "total": "6.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711403", "image_path": "images/X51005711403.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "19-03-2018", "total": "9.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711441", "image_path": "images/X51005711441.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "21-03-2018", "total": "6.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711442", "image_path": "images/X51005711442.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "16-03-2018", "total": "9.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711443", "image_path": "images/X51005711443.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005711444", "image_path": "images/X51005711444.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711445", "image_path": "images/X51005711445.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "12-03-2018", "total": "7.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711447", "image_path": "images/X51005711447.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "14-03-2018", "total": "2.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711449", "image_path": "images/X51005711449.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711451", "image_path": "images/X51005711451.png", "fields": {"vendor": "RSTORAN WAN SHENG", "date": "05-03-2018", "total": "6.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711452", "image_path": "images/X51005711452.png", "fields": {"vendor": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "21/03/2018", "total": "25.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711456", "image_path": "images/X51005711456.png", "fields": {"vendor": "MIZU MENTAI SDN. BHD.", "date": "31-03-2018", "total": "65.55"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005712039", "image_path": "images/X51005712039.png", "fields": {"vendor": "L TWO FLORIST & HANDICRAFT", "date": "21/03/2018", "total": "9.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005715007", "image_path": "images/X51005715007.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005715010", "image_path": "images/X51005715010.png", "fields": {"vendor": "WATSON'S PERSONAL CARE STORES SDN BHD", "date": "25032018", "total": "RM41.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005715451", "image_path": "images/X51005715451.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "06/02/18", "total": "14.65"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005715455", "image_path": "images/X51005715455.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005715456", "image_path": "images/X51005715456.png", "fields": {"vendor": "KHE ELECTRICAL TRADING", "date": "22/03/2018", "total": "101.75"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005717526", "image_path": "images/X51005717526.png", "fields": {"vendor": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "02/03/2018", "total": "28.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719814", "image_path": "images/X51005719814.png", "fields": {"vendor": "TK DIVISION KITCHEN SDN BHD", "date": "17/1/2018", "total": "RM 29.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719823", "image_path": "images/X51005719823.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005719855", "image_path": "images/X51005719855.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719856", "image_path": "images/X51005719856.png", "fields": {"vendor": "GOLDEN SCOOP SDN BHD", "date": "16/02/2018", "total": "21.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719857", "image_path": "images/X51005719857.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719862", "image_path": "images/X51005719862.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "03-02-18", "total": "3.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719863", "image_path": "images/X51005719863.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719882", "image_path": "images/X51005719882.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "17-02-18", "total": "213.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719883", "image_path": "images/X51005719883.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "17-02-18", "total": "108.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719886", "image_path": "images/X51005719886.png", "fields": {"vendor": "SUNFISH", "date": "05/01/2018", "total": "28.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719888", "image_path": "images/X51005719888.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005719889", "image_path": "images/X51005719889.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719893", "image_path": "images/X51005719893.png", "fields": {"vendor": "MR . DAKGALBI SOLARIS", "date": "2018-01-05", "total": "71.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719899", "image_path": "images/X51005719899.png", "fields": {"vendor": "LITTLE CRAVINGS SDN BHD", "date": "18-03-2018", "total": "RM53.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719902", "image_path": "images/X51005719902.png", "fields": {"vendor": "KING'S CONFECTIONERY S/B", "date": "11/03/18", "total": "25.15"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719903", "image_path": "images/X51005719903.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719906", "image_path": "images/X51005719906.png", "fields": {"vendor": "ZEN AND COFFEE 28 S/B", "date": "25 MAR 2018", "total": "105.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719914", "image_path": "images/X51005719914.png", "fields": {"vendor": "MR. D. I. Y. (KUCHAI) SDN BHD", "date": "16-03-18", "total": "53.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719917", "image_path": "images/X51005719917.png", "fields": {"vendor": "DOMMAL FOOD SERVICES SDN BHD", "date": "26/03/18", "total": "60.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005722699", "image_path": "images/X51005722699.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "11/02/18", "total": "11.80"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005724552", "image_path": "images/X51005724552.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724609", "image_path": "images/X51005724609.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005724611", "image_path": "images/X51005724611.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724621", "image_path": "images/X51005724621.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "06/03/2018", "total": "127.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724622", "image_path": "images/X51005724622.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724623", "image_path": "images/X51005724623.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724625", "image_path": "images/X51005724625.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724628", "image_path": "images/X51005724628.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724629", "image_path": "images/X51005724629.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "17/03/2018", "total": "174.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005742068", "image_path": "images/X51005742068.png", "fields": {"vendor": "BHPETROL PALEKBANG", "date": "24-03-2018", "total": "6.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005742110", "image_path": "images/X51005742110.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005745183", "image_path": "images/X51005745183.png", "fields": {"vendor": "BILLION SIX ENTERPRISE", "date": "22/02/2018", "total": "63.80"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005745188", "image_path": "images/X51005745188.png", "fields": {"vendor": "SLF CASH & CARRY", "date": "02/02/2018", "total": "48.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005745244", "image_path": "images/X51005745244.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005745249", "image_path": "images/X51005745249.png", "fields": {"vendor": "URBAN IDEA SDN BHD", "date": "27/02/2018", "total": "RM22.65"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005745296", "image_path": "images/X51005745296.png", "fields": {"vendor": "KMF FOODICIOUS SDN BHD", "date": "09-04-2018", "total": "31.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005746140", "image_path": "images/X51005746140.png", "fields": {"vendor": "YONG CEN ENTERPRISE", "date": "02/03/2018", "total": "63.35"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005746203", "image_path": "images/X51005746203.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005746204", "image_path": "images/X51005746204.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005746207", "image_path": "images/X51005746207.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005746210", "image_path": "images/X51005746210.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005749904", "image_path": "images/X51005749904.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005749905", "image_path": "images/X51005749905.png", "fields": {"vendor": "ENW HARDWARE CENTRE (M) SDN BHD", "date": "10/03/2018", "total": "34.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757199", "image_path": "images/X51005757199.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "01/03/18", "total": "4.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005757201", "image_path": "images/X51005757201.png", "fields": {"vendor": "AEON CO. (M) BHD.", "date": "28/02/2018", "total": "88.95"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757235", "image_path": "images/X51005757235.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "09/03/2018", "total": "31.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757273", "image_path": "images/X51005757273.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "12-03-18", "total": "45.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757286", "image_path": "images/X51005757286.png", "fields": {"vendor": "TSH POWER HARDWARE TRADING", "date": "10/10/2017", "total": "8.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757290", "image_path": "images/X51005757290.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "17-03-18", "total": "42.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757294", "image_path": "images/X51005757294.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "18-03-18", "total": "10.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757308", "image_path": "images/X51005757308.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757342", "image_path": "images/X51005757342.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757351", "image_path": "images/X51005757351.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "24-03-18", "total": "14.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757353", "image_path": "images/X51005757353.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "24-03-18", "total": "12.30"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005763940", "image_path": "images/X51005763940.png", "fields": {"vendor": "ELITETRAX MARKETING SDN BHD", "date": "11.02.18", "total": "60.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005763958", "image_path": "images/X51005763958.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005763999", "image_path": "images/X51005763999.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005764031", "image_path": "images/X51005764031.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806679", "image_path": "images/X51005806679.png", "fields": {"vendor": "LEE WAH FLORIST SDN BHD", "date": "02/02/2018", "total": "374.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806692", "image_path": "images/X51005806692.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005806695", "image_path": "images/X51005806695.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806698", "image_path": "images/X51005806698.png", "fields": {"vendor": "ADVANCO COMPANY", "date": "28/02/2018", "total": "10.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806703", "image_path": "images/X51005806703.png", "fields": {"vendor": "SINNATHAMBY HOLDINGS SDN. BHD.", "date": "06/02/2018", "total": "109.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806716", "image_path": "images/X51005806716.png", "fields": {"vendor": "ADVANCO COMPANY", "date": "17/01/2018", "total": "7.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806718", "image_path": "images/X51005806718.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806719", "image_path": "images/X51005806719.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806720", "image_path": "images/X51005806720.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005889296", "image_path": "images/X51005889296.png", "fields": {"vendor": "IKANO HANDEL SDN BHD", "date": "25/04/18", "total": "22.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008057", "image_path": "images/X51006008057.png", "fields": {"vendor": "TRENDYMAX (M) SDN. BHD.", "date": "15/01/2018", "total": "329.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008074", "image_path": "images/X51006008074.png", "fields": {"vendor": "PRINT EXPERT SDN BHD", "date": "12/01/2018", "total": "4.25"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008081", "image_path": "images/X51006008081.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008083", "image_path": "images/X51006008083.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008090", "image_path": "images/X51006008090.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008091", "image_path": "images/X51006008091.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "05/03/18", "total": "9.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008092", "image_path": "images/X51006008092.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008093", "image_path": "images/X51006008093.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008197", "image_path": "images/X51006008197.png", "fields": {"vendor": "RELAIS TOTAL OULMES", "date": "30/03/2018", "total": "56.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006311714", "image_path": "images/X51006311714.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006311758", "image_path": "images/X51006311758.png", "fields": {"vendor": "TONYMOLY VIVA CITY", "date": "29/03/2018", "total": "100.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006311767", "image_path": "images/X51006311767.png", "fields": {"vendor": "TONYMOLY VIVA CITY", "date": "29/03/2018", "total": "48.95"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006311778", "image_path": "images/X51006311778.png", "fields": {"vendor": "ANZEL ADVERTISING (M) SDN BHD", "date": "21/03/2018", "total": "7.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006327976", "image_path": "images/X51006327976.png", "fields": {"vendor": "PREMIO STATIONERY SDN BHD", "date": "08/02/2017", "total": "25.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006327978", "image_path": "images/X51006327978.png", "fields": {"vendor": "Y SOON FATT S/B", "date": "9/2/2017", "total": "362.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006328345", "image_path": "images/X51006328345.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006328920", "image_path": "images/X51006328920.png", "fields": {"vendor": "B & BEST RESTAURANT", "date": "20/03/2017", "total": "14.85"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006328937", "image_path": "images/X51006328937.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006328967", "image_path": "images/X51006328967.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006329399", "image_path": "images/X51006329399.png", "fields": {"vendor": "OLIVE9 PHARMACY SDN BHD", "date": "31/03/2017", "total": "12.15"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006329402", "image_path": "images/X51006329402.png", "fields": {"vendor": "SEGI CASH & CARRY SDN. BHD.", "date": "06/04/17", "total": "50.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006332575", "image_path": "images/X51006332575.png", "fields": {"vendor": "TANJONGMAS BOOKCENTRE (PJ) SDN BHD", "date": "17/03/2017", "total": "62.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006332641", "image_path": "images/X51006332641.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006332649", "image_path": "images/X51006332649.png", "fields": {"vendor": "BEMED (SP) SDN. BHD.", "date": "25/FEB/2017", "total": "217.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006334139", "image_path": "images/X51006334139.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006334699", "image_path": "images/X51006334699.png", "fields": {"vendor": "SEGI CASH & CARRY SDN.BHD", "date": "05 JAN 2017", "total": "12.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006334742", "image_path": "images/X51006334742.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006334766", "image_path": "images/X51006334766.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006334926", "image_path": "images/X51006334926.png", "fields": {"vendor": "GOLDEN ARCHES RESTAURANTS SDN BHD", "date": "25/12/2016", "total": "29.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006334927", "image_path": "images/X51006334927.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006335314", "image_path": "images/X51006335314.png", "fields": {"vendor": "MEI LET RESTAURANT", "date": "22/01/2017", "total": "67.85"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006349081", "image_path": "images/X51006349081.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006349083", "image_path": "images/X51006349083.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006349085", "image_path": "images/X51006349085.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006350750", "image_path": "images/X51006350750.png", "fields": {"vendor": "GL HANDICRAFT & TAII ORING", "date": "27/03/2018", "total": "130.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006350763", "image_path": "images/X51006350763.png", "fields": {"vendor": "GL HANDICRAFT & TAII ORING", "date": "09/04/2018", "total": "104.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387660", "image_path": "images/X51006387660.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387740", "image_path": "images/X51006387740.png", "fields": {"vendor": "ARTRANGE STATIONERS & PRINT SDN BHD", "date": "10/04/2017", "total": "15.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387813", "image_path": "images/X51006387813.png", "fields": {"vendor": "TOKYO KITCHEN (CITTA MALL) TOKYO KITCHEN SDN BHD", "date": "23-04-2017", "total": "113.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387847", "image_path": "images/X51006387847.png", "fields": {"vendor": "BEMED (SP) SDN. BHD.", "date": "15/APR/2017", "total": "635.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387850", "image_path": "images/X51006387850.png", "fields": {"vendor": "YONG CEN ENTERPRISE", "date": "25/04/2017", "total": "94.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387931", "image_path": "images/X51006387931.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387951", "image_path": "images/X51006387951.png", "fields": {"vendor": "AMANO MALAYSIA SDN BHD", "date": "30/04/2017", "total": "RM3.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387953", "image_path": "images/X51006387953.png", "fields": {"vendor": "AMANO MALAYSIA SDN BHD", "date": "30/04/2017", "total": "RM1.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387971", "image_path": "images/X51006387971.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "05-05-17", "total": "42.35"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006388064", "image_path": "images/X51006388064.png", "fields": {"vendor": "BEMED (SP) SDN. BHD.", "date": "14/MAY/2017", "total": "191.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006388068", "image_path": "images/X51006388068.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006388081", "image_path": "images/X51006388081.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006388082", "image_path": "images/X51006388082.png", "fields": {"vendor": "BROADVIEW MARKETING SDN BHD", "date": "15/05/2017", "total": "4.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006388089", "image_path": "images/X51006388089.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006389865", "image_path": "images/X51006389865.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "12-11-2017", "total": "62.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006389884", "image_path": "images/X51006389884.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "22-11-17", "total": "182.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006389888", "image_path": "images/X51006389888.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "01-11-17", "total": "52.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006389893", "image_path": "images/X51006389893.png", "fields": {"vendor": "IN-SPARKLE TRADING SDN BHD", "date": "21/10/2017", "total": "250.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006389894", "image_path": "images/X51006389894.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006389898", "image_path": "images/X51006389898.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006392167", "image_path": "images/X51006392167.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006392273", "image_path": "images/X51006392273.png", "fields": {"vendor": "BROADVIEW MARKETING SDN BHD", "date": "03/06/2017", "total": "18.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006392299", "image_path": "images/X51006392299.png", "fields": {"vendor": "BEMED (SP) SDN. BHD.", "date": "14/JUN/2017", "total": "165.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006392313", "image_path": "images/X51006392313.png", "fields": {"vendor": "SUPER.SEVEN CASH & CARRY SDN BHD", "date": "22-06-2017", "total": "RM28.05"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006393376", "image_path": "images/X51006393376.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "10-05-17", "total": "11.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006401836", "image_path": "images/X51006401836.png", "fields": {"vendor": "FIVE STAR CASH & CARRY", "date": "19/01/17", "total": "19.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006401845", "image_path": "images/X51006401845.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006401853", "image_path": "images/X51006401853.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006401869", "image_path": "images/X51006401869.png", "fields": {"vendor": "KING'S CONFECTIONERY S/B", "date": "09/02/17", "total": "19.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006401940", "image_path": "images/X51006401940.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006401978", "image_path": "images/X51006401978.png", "fields": {"vendor": "B & BEST RESTAURANT", "date": "22/04/2017", "total": "22.25"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414394", "image_path": "images/X51006414394.png", "fields": {"vendor": "RESTORAN SIAM VILLAGE", "date": "27/04/2018", "total": "275.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006414425", "image_path": "images/X51006414425.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414427", "image_path": "images/X51006414427.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414431", "image_path": "images/X51006414431.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "03 APR 2018", "total": "$7.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414433", "image_path": "images/X51006414433.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006414470", "image_path": "images/X51006414470.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "09 APR 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414485", "image_path": "images/X51006414485.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "11 APR 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414592", "image_path": "images/X51006414592.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414593", "image_path": "images/X51006414593.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414631", "image_path": "images/X51006414631.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "18 APR 2018", "total": "$7.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414632", "image_path": "images/X51006414632.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414633", "image_path": "images/X51006414633.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "16 APR 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414674", "image_path": "images/X51006414674.png", "fields": {"vendor": "DOMINO'S PIZZA", "date": "17/04/18", "total": "25.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414677", "image_path": "images/X51006414677.png", "fields": {"vendor": "THE COFFEE BEAN & TEA LEAF (M) SDN. BHD.", "date": "08/04/2018", "total": "12.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414679", "image_path": "images/X51006414679.png", "fields": {"vendor": "DE MAXIMUM THAI EXPRESS SDN BHD", "date": "14/04/2018", "total": "21.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414700", "image_path": "images/X51006414700.png", "fields": {"vendor": "AEON CO. (M) SDN BHD", "date": "22/04/2018", "total": "10.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414702", "image_path": "images/X51006414702.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006414703", "image_path": "images/X51006414703.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "22/04/2018", "total": "98.35"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414708", "image_path": "images/X51006414708.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414711", "image_path": "images/X51006414711.png", "fields": {"vendor": "DOMINO'S PIZZA", "date": "28/04/18", "total": "30.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414713", "image_path": "images/X51006414713.png", "fields": {"vendor": "YHM AEON TEBRAU CITY", "date": "17/04/2018", "total": "81.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414714", "image_path": "images/X51006414714.png", "fields": {"vendor": "THE TOAST F&B SDN BHD", "date": "08/04/2018", "total": "18.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414717", "image_path": "images/X51006414717.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414718", "image_path": "images/X51006414718.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "20/04/2018", "total": "46.55"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414721", "image_path": "images/X51006414721.png", "fields": {"vendor": "DOMINO'S PIZZA", "date": "27/04/18", "total": "7.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414733", "image_path": "images/X51006414733.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "01/04/2018", "total": "122.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006441473", "image_path": "images/X51006441473.png", "fields": {"vendor": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "19/05/18", "total": "38.37"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006466060", "image_path": "images/X51006466060.png", "fields": {"vendor": "WESTERN EASTERN STATIONERY SDN. BHD", "date": "30-04-2018", "total": "1.38"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006466065", "image_path": "images/X51006466065.png", "fields": {"vendor": "GHEE HIANG GH DISTRIBUTOR & MARKETING SDN BHD", "date": "13/04/2018", "total": "25.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006466066", "image_path": "images/X51006466066.png", "fields": {"vendor": "MENTAI INITIAL SDN BHD", "date": "21-04-2018", "total": "41.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006502529", "image_path": "images/X51006502529.png", "fields": {"vendor": "HAXINCONE RESOURCES SDN BHD", "date": "20/04/2018", "total": "3.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006502534", "image_path": "images/X51006502534.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006502535", "image_path": "images/X51006502535.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006554841", "image_path": "images/X51006554841.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006555806", "image_path": "images/X51006555806.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "30/07/2017", "total": "20.21"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006555814", "image_path": "images/X51006555814.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "27/07/2017", "total": "94.19"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006555817", "image_path": "images/X51006555817.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "25/07/2017", "total": "24.83"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006555819", "image_path": "images/X51006555819.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006555833", "image_path": "images/X51006555833.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556646", "image_path": "images/X51006556646.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "21/08/2017", "total": "73.55"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556654", "image_path": "images/X51006556654.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556656", "image_path": "images/X51006556656.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "17/08/2017", "total": "7.97"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556657", "image_path": "images/X51006556657.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006556723", "image_path": "images/X51006556723.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556728", "image_path": "images/X51006556728.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006556730", "image_path": "images/X51006556730.png", "fields": {"vendor": "MAKASSAR FRESH MARKET S/B", "date": "05-AUG-2017", "total": "RM40.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556734", "image_path": "images/X51006556734.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556738", "image_path": "images/X51006556738.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "03/08/2017", "total": "51.88"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556740", "image_path": "images/X51006556740.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556809", "image_path": "images/X51006556809.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556818", "image_path": "images/X51006556818.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "03/09/2017", "total": "29.59"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006556823", "image_path": "images/X51006556823.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "30/09/2017", "total": "26.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556824", "image_path": "images/X51006556824.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "29/09/2017", "total": "-1.73"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556825", "image_path": "images/X51006556825.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "28/09/2017", "total": "48.04"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556826", "image_path": "images/X51006556826.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556831", "image_path": "images/X51006556831.png", "fields": {"vendor": "PINGHWAI TRADING SDN BHD", "date": "30/09/2017", "total": "616.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556839", "image_path": "images/X51006556839.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "18/09/2017", "total": "5.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556852", "image_path": "images/X51006556852.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "11/09/2017", "total": "65.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556861", "image_path": "images/X51006556861.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "08/09/2017", "total": "23.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557115", "image_path": "images/X51006557115.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557161", "image_path": "images/X51006557161.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "24/10/2017", "total": "41.87"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557164", "image_path": "images/X51006557164.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "18/10/2017", "total": "31.05"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557168", "image_path": "images/X51006557168.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "23/10/2017", "total": "39.87"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557170", "image_path": "images/X51006557170.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "29/10/2017", "total": "58.86"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557178", "image_path": "images/X51006557178.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "25/10/2017", "total": "35.01"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557179", "image_path": "images/X51006557179.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "22/10/2017", "total": "34.21"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557185", "image_path": "images/X51006557185.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "17/10/2017", "total": "110.46"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557187", "image_path": "images/X51006557187.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006557193", "image_path": "images/X51006557193.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "14/10/2017", "total": "33.80"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006557196", "image_path": "images/X51006557196.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557198", "image_path": "images/X51006557198.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "10/10/2017", "total": "27.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557199", "image_path": "images/X51006557199.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "09/10/2017", "total": "60.24"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557202", "image_path": "images/X51006557202.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "08/10/2017", "total": "46.06"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557208", "image_path": "images/X51006557208.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557209", "image_path": "images/X51006557209.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557213", "image_path": "images/X51006557213.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "01/10/2017", "total": "31.32"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619328", "image_path": "images/X51006619328.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619338", "image_path": "images/X51006619338.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619341", "image_path": "images/X51006619341.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "06-04-16", "total": "RM 8.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619343", "image_path": "images/X51006619343.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "17-04-16", "total": "RM 22.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006619496", "image_path": "images/X51006619496.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "14-12-16", "total": "61.65"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619503", "image_path": "images/X51006619503.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619506", "image_path": "images/X51006619506.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619509", "image_path": "images/X51006619509.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619550", "image_path": "images/X51006619550.png", "fields": {"vendor": "HAI-O RAYA BHD", "date": "15/12/2016", "total": "47.70"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006619564", "image_path": "images/X51006619564.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619566", "image_path": "images/X51006619566.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "05-12-16", "total": "15.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619569", "image_path": "images/X51006619569.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619694", "image_path": "images/X51006619694.png", "fields": {"vendor": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "11/02/16", "total": "2.56"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619696", "image_path": "images/X51006619696.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "03-02-16", "total": "82.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619697", "image_path": "images/X51006619697.png", "fields": {"vendor": "CHEF LEE SDN BHD", "date": "13-02-2016", "total": "RM96.20"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006619698", "image_path": "images/X51006619698.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "25-01-16", "total": "RM 21.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619700", "image_path": "images/X51006619700.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619703", "image_path": "images/X51006619703.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619704", "image_path": "images/X51006619704.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619757", "image_path": "images/X51006619757.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619758", "image_path": "images/X51006619758.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "24-01-16", "total": "13.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619760", "image_path": "images/X51006619760.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619765", "image_path": "images/X51006619765.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "08-01-16", "total": "RM 64.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619766", "image_path": "images/X51006619766.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006619772", "image_path": "images/X51006619772.png", "fields": {"vendor": "GOLDEN ARCHES RESTAURANTS SDN BHD", "date": "24/07/2016", "total": "28.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619777", "image_path": "images/X51006619777.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "30-06-16", "total": "27.30"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006619779", "image_path": "images/X51006619779.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619782", "image_path": "images/X51006619782.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006619790", "image_path": "images/X51006619790.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619842", "image_path": "images/X51006619842.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619854", "image_path": "images/X51006619854.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "04-06-16", "total": "2.10"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006619862", "image_path": "images/X51006619862.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "07-06-16", "total": "RM 13.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620175", "image_path": "images/X51006620175.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620181", "image_path": "images/X51006620181.png", "fields": {"vendor": "NADEJE PLATINUM SDN BHD", "date": "2016/05/01", "total": "RM51.30"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006620186", "image_path": "images/X51006620186.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "22-04-16", "total": "RM 68.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620187", "image_path": "images/X51006620187.png", "fields": {"vendor": "ANEKA INTERTRADE MARKETING SDN BHD", "date": "19/05/16", "total": "6.85"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620192", "image_path": "images/X51006620192.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620414", "image_path": "images/X51006620414.png", "fields": {"vendor": "EDEN IMPRESSION SDN BHD", "date": "20/10/2016", "total": "RM9.75"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620437", "image_path": "images/X51006620437.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006647932", "image_path": "images/X51006647932.png", "fields": {"vendor": "UROKO JAPANESE CUISINE SDN BHD", "date": "14/05/2018", "total": "87.10"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006647984", "image_path": "images/X51006647984.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006679216", "image_path": "images/X51006679216.png", "fields": {"vendor": "FTOF NOODLE HOUSE", "date": "21/05/2018", "total": "RM31.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006679222", "image_path": "images/X51006679222.png", "fields": {"vendor": "EIGHT OUNCE COFFEE CO.", "date": "24-05-2018", "total": "39.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006733494", "image_path": "images/X51006733494.png", "fields": {"vendor": "KEDAI UHAT DAN RUNCIT CHONG HWA", "date": "OCT 3, 2016", "total": "RM33.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006733495", "image_path": "images/X51006733495.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006856981", "image_path": "images/X51006856981.png", "fields": {"vendor": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "07/07/17", "total": "13.78"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006856982", "image_path": "images/X51006856982.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006857071", "image_path": "images/X51006857071.png", "fields": {"vendor": "K STATIONERY & OFFICE SUPPLIES", "date": "15/07/2017", "total": "148.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006857137", "image_path": "images/X51006857137.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006857265", "image_path": "images/X51006857265.png", "fields": {"vendor": "MPH BOOKSTORES SDN BHD", "date": "11/12/2017", "total": "31.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006857540", "image_path": "images/X51006857540.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006867435", "image_path": "images/X51006867435.png", "fields": {"vendor": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "18/05/18", "total": "2.28"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006867436", "image_path": "images/X51006867436.png", "fields": {"vendor": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "24/05/18", "total": "4.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006882603", "image_path": "images/X51006882603.png", "fields": {"vendor": "ECO-SHOP MARKETING SDN BHD", "date": "26/02/2018", "total": "16.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006912959", "image_path": "images/X51006912959.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006912972", "image_path": "images/X51006912972.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "15 MAY 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006912974", "image_path": "images/X51006912974.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "30 MAY 2018", "total": "$8.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006912998", "image_path": "images/X51006912998.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913007", "image_path": "images/X51006913007.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "27/05/2018", "total": "99.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913018", "image_path": "images/X51006913018.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006913024", "image_path": "images/X51006913024.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "14 MAY 2018", "total": "$8.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006913028", "image_path": "images/X51006913028.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "07 MAY 2018", "total": "$8.70"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006913032", "image_path": "images/X51006913032.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913054", "image_path": "images/X51006913054.png", "fields": {"vendor": "DE LUXE CIRCLE FRESH MART SDN BHD", "date": "12/05/18", "total": "12.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913055", "image_path": "images/X51006913055.png", "fields": {"vendor": "VERBENA CONFECTIONERY SDN BHD", "date": "12/05/2018", "total": "75.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913059", "image_path": "images/X51006913059.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "22 MAY 2018", "total": "$11.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913060", "image_path": "images/X51006913060.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913067", "image_path": "images/X51006913067.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913070", "image_path": "images/X51006913070.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "24 MAY 2018", "total": "$8.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103578", "image_path": "images/X51007103578.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "06-04-18", "total": "RM 31.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103599", "image_path": "images/X51007103599.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "11-04-18", "total": "RM 9.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103610", "image_path": "images/X51007103610.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103643", "image_path": "images/X51007103643.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "19-04-18", "total": "RM 34.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103649", "image_path": "images/X51007103649.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103668", "image_path": "images/X51007103668.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007103675", "image_path": "images/X51007103675.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "25-04-18", "total": "48.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103681", "image_path": "images/X51007103681.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "26-04-18", "total": "2.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103691", "image_path": "images/X51007103691.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "28/04/2018", "total": "26.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103692", "image_path": "images/X51007103692.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "28-04-18", "total": "53.20"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007135037", "image_path": "images/X51007135037.png", "fields": {"vendor": "S&Y STATIONERY", "date": "05-JAN-2017", "total": "72.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007225398", "image_path": "images/X51007225398.png", "fields": {"vendor": "ENW HARDWARE CENTRE (M) SDN. BHD.", "date": "13/04/2018", "total": "27.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007225406", "image_path": "images/X51007225406.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007228448", "image_path": "images/X51007228448.png", "fields": {"vendor": "KFA SUPPLY", "date": "27/05/2018", "total": "11.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231274", "image_path": "images/X51007231274.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231276", "image_path": "images/X51007231276.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007231331", "image_path": "images/X51007231331.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007231336", "image_path": "images/X51007231336.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "13 MAY 2018", "total": "$8.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231338", "image_path": "images/X51007231338.png", "fields": {"vendor": "DIMILIKI OLEH T PLUS F&B SDN. BHD.", "date": "11/05/2018", "total": "9.45"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007231341", "image_path": "images/X51007231341.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231343", "image_path": "images/X51007231343.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231344", "image_path": "images/X51007231344.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "05 MAY 2018", "total": "$11.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231346", "image_path": "images/X51007231346.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231365", "image_path": "images/X51007231365.png", "fields": {"vendor": "OLD TOWN KOPITIAM SDN BHD", "date": "05 MAY 18", "total": "28.50"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007231372", "image_path": "images/X51007231372.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231374", "image_path": "images/X51007231374.png", "fields": {"vendor": "WARAKUYA PERMAS CITY SDN BHD", "date": "07/05/2018", "total": "24.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007262315", "image_path": "images/X51007262315.png", "fields": {"vendor": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "21/05/2018", "total": "70.30"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007262328", "image_path": "images/X51007262328.png", "fields": {"vendor": "FARMASI LIGAMAS", "date": "20/05/2018", "total": "25.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007262330", "image_path": "images/X51007262330.png", "fields": {"vendor": "SWC ENTERPRISE SDN BHD", "date": "23/03/2018", "total": "41.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339094", "image_path": "images/X51007339094.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "22/05/2017", "total": "35.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339100", "image_path": "images/X51007339100.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "18/04/2017", "total": "3.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339105", "image_path": "images/X51007339105.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339106", "image_path": "images/X51007339106.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "07/05/2017", "total": "43.7"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339109", "image_path": "images/X51007339109.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339111", "image_path": "images/X51007339111.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "12/08/2017", "total": "3.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339112", "image_path": "images/X51007339112.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "24/05/2017", "total": "5.80"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339113", "image_path": "images/X51007339113.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "24/07/2017", "total": "5.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339115", "image_path": "images/X51007339115.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "31/10/2017", "total": "3.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339119", "image_path": "images/X51007339119.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339122", "image_path": "images/X51007339122.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339126", "image_path": "images/X51007339126.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "20/09/2017", "total": "12.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339130", "image_path": "images/X51007339130.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "20/10/2017", "total": "8.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339134", "image_path": "images/X51007339134.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339146", "image_path": "images/X51007339146.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "28/03/2017", "total": "16.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339150", "image_path": "images/X51007339150.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "18/07/2017", "total": "35.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339151", "image_path": "images/X51007339151.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "15/07/2017", "total": "8.70"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339152", "image_path": "images/X51007339152.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "06/07/2017", "total": "4.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339156", "image_path": "images/X51007339156.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "08/07/2017", "total": "8.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339158", "image_path": "images/X51007339158.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "19/07/2017", "total": "5.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339159", "image_path": "images/X51007339159.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339160", "image_path": "images/X51007339160.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339162", "image_path": "images/X51007339162.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "02/12/2017", "total": "8.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339163", "image_path": "images/X51007339163.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339164", "image_path": "images/X51007339164.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "26/11/2017", "total": "9.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339166", "image_path": "images/X51007339166.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "04/12/2017", "total": "3.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339167", "image_path": "images/X51007339167.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "11/12/2017", "total": "7.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339643", "image_path": "images/X51007339643.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "30/03/2017", "total": "6.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339647", "image_path": "images/X51007339647.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "15/11/2017", "total": "16.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339656", "image_path": "images/X51007339656.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "10/05/2017", "total": "16.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339658", "image_path": "images/X51007339658.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "04/09/2017", "total": "28.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007391372", "image_path": "images/X51007391372.png", "fields": {"vendor": "FY EAGLE ENTERPRISE", "date": "24/05/2018", "total": "52.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007391390", "image_path": "images/X51007391390.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007433809", "image_path": "images/X51007433809.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007579719", "image_path": "images/X51007579719.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846266", "image_path": "images/X51007846266.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846268", "image_path": "images/X51007846268.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846269", "image_path": "images/X51007846269.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "04 JUN 2018", "total": "RM7.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846286", "image_path": "images/X51007846286.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "09 JUN 2018", "total": "RM7.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846288", "image_path": "images/X51007846288.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846289", "image_path": "images/X51007846289.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846290", "image_path": "images/X51007846290.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846301", "image_path": "images/X51007846301.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "10 JUN 2018", "total": "RM8.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846302", "image_path": "images/X51007846302.png", "fields": {"vendor": "MOONLIGHT CAKE HOUSE SDN BHD", "date": "09/06/2018", "total": "RM15.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846303", "image_path": "images/X51007846303.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007846304", "image_path": "images/X51007846304.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846305", "image_path": "images/X51007846305.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "10/06/2018", "total": "127.35"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846307", "image_path": "images/X51007846307.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "12 JUN 2018", "total": "RM7.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846321", "image_path": "images/X51007846321.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007846325", "image_path": "images/X51007846325.png", "fields": {"vendor": "DE LUXE CIRCLE FRESH MART SDN BHD", "date": "02/06/18", "total": "25.85"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846350", "image_path": "images/X51007846350.png", "fields": {"vendor": "PASARAYA CINWA SDN BHD", "date": "15/06/2018", "total": "14.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846353", "image_path": "images/X51007846353.png", "fields": {"vendor": "THE TOAST F&B SDN BHD", "date": "16/06/2018", "total": "28.15"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007846355", "image_path": "images/X51007846355.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846358", "image_path": "images/X51007846358.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846360", "image_path": "images/X51007846360.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846361", "image_path": "images/X51007846361.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846368", "image_path": "images/X51007846368.png", "fields": {"vendor": "GRANDMA HOMES RESTAURANT", "date": "13/06/2018", "total": "473.30"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007846379", "image_path": "images/X51007846379.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846387", "image_path": "images/X51007846387.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846388", "image_path": "images/X51007846388.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "18 JUN 2018", "total": "RM8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846392", "image_path": "images/X51007846392.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846395", "image_path": "images/X51007846395.png", "fields": {"vendor": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "24/06/2018", "total": "12.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846396", "image_path": "images/X51007846396.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007846397", "image_path": "images/X51007846397.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846400", "image_path": "images/X51007846400.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846412", "image_path": "images/X51007846412.png", "fields": {"vendor": "LAVENDER CONFECTIONERY & BAKERY S/B", "date": "17/06/2018", "total": "26.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846451", "image_path": "images/X51007846451.png", "fields": {"vendor": "PASIR EMAS HARDWARE SDN BHD", "date": "23/06/18", "total": "36.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008030560", "image_path": "images/X51008030560.png", "fields": {"vendor": "RESTORAN DE COFFEE O", "date": "03/04/2018", "total": "11.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008030561", "image_path": "images/X51008030561.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008030565", "image_path": "images/X51008030565.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "04-04-2018", "total": "7.80"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008030566", "image_path": "images/X51008030566.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "09-04-2018", "total": "8.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042778", "image_path": "images/X51008042778.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "05-05-2018", "total": "19.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042780", "image_path": "images/X51008042780.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008042781", "image_path": "images/X51008042781.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042782", "image_path": "images/X51008042782.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "02-04-2018", "total": "6.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042786", "image_path": "images/X51008042786.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042787", "image_path": "images/X51008042787.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042793", "image_path": "images/X51008042793.png", "fields": {"vendor": "SANG KEE CHERAS RESTAURANT", "date": "03/05/2018", "total": "2.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008063849", "image_path": "images/X51008063849.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "28-05-18", "total": "2.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099044", "image_path": "images/X51008099044.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "18-06-2018", "total": "6.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099047", "image_path": "images/X51008099047.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099071", "image_path": "images/X51008099071.png", "fields": {"vendor": "LEONG HENG SHELL SERVICE STATION", "date": "20/06/18", "total": "50.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008099084", "image_path": "images/X51008099084.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "26-06-2018", "total": "4.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099086", "image_path": "images/X51008099086.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099087", "image_path": "images/X51008099087.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "11-06-2018", "total": "7.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099090", "image_path": "images/X51008099090.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099102", "image_path": "images/X51008099102.png", "fields": {"vendor": "MIZU MENTAI SDN. BHD.", "date": "04-06-2018", "total": "68.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008114260", "image_path": "images/X51008114260.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "02-05-18", "total": "23.60"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008114262", "image_path": "images/X51008114262.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "05-05-18", "total": "137.15"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008114282", "image_path": "images/X51008114282.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "04-06-18", "total": "20.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008114321", "image_path": "images/X51008114321.png", "fields": {"vendor": "FILL IN ENTERPRISE", "date": "03/06/18", "total": "100.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008122920", "image_path": "images/X51008122920.png", "fields": {"vendor": "C W KHOO HARDWARE SDN BHD", "date": "04-05-18", "total": "19.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008123580", "image_path": "images/X51008123580.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "17-06-18", "total": "8.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008123586", "image_path": "images/X51008123586.png", "fields": {"vendor": "MYNEWS RETAIL SB", "date": "29/06/2018", "total": "7.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008123599", "image_path": "images/X51008123599.png", "fields": {"vendor": "OGN GROUP SDN BHD", "date": "17/06/2018", "total": "28.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008123604", "image_path": "images/X51008123604.png", "fields": {"vendor": "OGN GROUP SDN BHD", "date": "24/06/2018", "total": "52.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008128052", "image_path": "images/X51008128052.png", "fields": {"vendor": "PANDAH INDAH PULAU KETAM RESTAURANT", "date": "30-04-2018", "total": "93.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008128062", "image_path": "images/X51008128062.png", "fields": {"vendor": "RESTAURANT JIAWEI JIAWEI HOUSE", "date": "11/5/2018", "total": "27.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008128065", "image_path": "images/X51008128065.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "03-05-18", "total": "19.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008142030", "image_path": "images/X51008142030.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "05-06-2018", "total": "52.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008142031", "image_path": "images/X51008142031.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "22-05-2018", "total": "71.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008142033", "image_path": "images/X51008142033.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "19-05-2018", "total": "42.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008142034", "image_path": "images/X51008142034.png", "fields": {"vendor": "MEGAH RETAIL SDN BHD", "date": "09/05/2018", "total": "4.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008142063", "image_path": "images/X51008142063.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "30/04/2018", "total": "404.39"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008142068", "image_path": "images/X51008142068.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "11/05/2018", "total": "68.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008145450", "image_path": "images/X51008145450.png", "fields": {"vendor": "GH DISTRIBUTOR & MARKETING SDN BHD", "date": "20/06/2018", "total": "85.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164420", "image_path": "images/X51008164420.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "03/04/18", "total": "7.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164524", "image_path": "images/X51008164524.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "15-07-18", "total": "7.15"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164525", "image_path": "images/X51008164525.png", "fields": {"vendor": "PASAR RAYA MEGA MAJU (SEMENYIH) SDN BHD", "date": "03/07/2018", "total": "30.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164969", "image_path": "images/X51008164969.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "14-06-2018", "total": "59.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164992", "image_path": "images/X51008164992.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "30-05-2018", "total": "87.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164996", "image_path": "images/X51008164996.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "17-06-2018", "total": "58.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164998", "image_path": "images/X51008164998.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "20-06-2018", "total": "38.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51009447842", "image_path": "images/X51009447842.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51009453729", "image_path": "images/X51009453729.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51009453801", "image_path": "images/X51009453801.png", "fields": {"vendor": "GL HANDICRAFT & TAIL ORING", "date": "20/03/2018", "total": "102.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51009453804", "image_path": "images/X51009453804.png", "fields": {"vendor": "LIAN HING STATIONERY SDN BHD", "date": "27/03/2018", "total": "12.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51009568881", "image_path": "images/X51009568881.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619709", "image_path": "images/X51006619709.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "24-01-16", "total": "RM 57.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619570", "image_path": "images/X51006619570.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X00016469612", "image_path": "images/X00016469612.png", "fields": {"vendor": "BOOK TA .K (TAMAN DAYA) SDN BHD", "date": "25/12/2018", "total": "9.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005200931", "image_path": "images/X51005200931.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005230605", "image_path": "images/X51005230605.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433538", "image_path": "images/X51005433538.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "12 MAR 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005441401", "image_path": "images/X51005441401.png", "fields": {"vendor": "THREE STOOGES", "date": "12/03/2018", "total": "343.95"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005441407", "image_path": "images/X51005441407.png", "fields": {"vendor": "TASTE OF THE WORLD SDN BHD", "date": "5/3/2018", "total": "64.15"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442344", "image_path": "images/X51005442344.png", "fields": {"vendor": "YONG TAT HARDWARE TRADING", "date": "13/03/2018", "total": "100.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442376", "image_path": "images/X51005442376.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "22 MAR 2018", "total": "$7.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442386", "image_path": "images/X51005442386.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "21 MAR 2018", "total": "$8.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442392", "image_path": "images/X51005442392.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "29 MAR 2018", "total": "$7.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005444037", "image_path": "images/X51005444037.png", "fields": {"vendor": "NANDO'S CHICKENLAND MALAYSIA SDN BHD", "date": "28 MAR 18", "total": "129.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005444040", "image_path": "images/X51005444040.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005444041", "image_path": "images/X51005444041.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005444046", "image_path": "images/X51005444046.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005447841", "image_path": "images/X51005447841.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005447844", "image_path": "images/X51005447844.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005447852", "image_path": "images/X51005447852.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "20-02-18", "total": "9.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568890", "image_path": "images/X51005568890.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005568891", "image_path": "images/X51005568891.png", "fields": {"vendor": "HON HWA HARDWARE TRADING", "date": "08/02/2017", "total": "277.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568899", "image_path": "images/X51005568899.png", "fields": {"vendor": "MR. D.I.Y. SDN BHD", "date": "18-10-17", "total": "5.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005582745", "image_path": "images/X51005582745.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005605333", "image_path": "images/X51005605333.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "07/01/18", "total": "31.45"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005605335", "image_path": "images/X51005605335.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "12/01/18", "total": "21.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005663272", "image_path": "images/X51005663272.png", "fields": {"vendor": "WAHIN HARDWARE SDN BHD", "date": "04/12/17", "total": "42.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663278", "image_path": "images/X51005663278.png", "fields": {"vendor": "IKANO HANDEL SDN BHD", "date": "23/12/17", "total": "73.30"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005676538", "image_path": "images/X51005676538.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "04/01/2018", "total": "44.73"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676539", "image_path": "images/X51005676539.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "10/01/2018", "total": "23.32"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676543", "image_path": "images/X51005676543.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "02/01/2018", "total": "13.25"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676548", "image_path": "images/X51005676548.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005677327", "image_path": "images/X51005677327.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005677332", "image_path": "images/X51005677332.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "12/01/2018", "total": "7.95"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005677334", "image_path": "images/X51005677334.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "31/01/2018", "total": "82.68"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005677335", "image_path": "images/X51005677335.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "24/01/2018", "total": "74.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005705804", "image_path": "images/X51005705804.png", "fields": {"vendor": "ASO ELECTRICAL TRADING SDN BHD", "date": "04/12/2017", "total": "99.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711404", "image_path": "images/X51005711404.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "14-03-2018", "total": "4.80"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005711446", "image_path": "images/X51005711446.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005711454", "image_path": "images/X51005711454.png", "fields": {"vendor": "PAPPARICH BMC", "date": "24 MAR 18", "total": "72.93"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005712021", "image_path": "images/X51005712021.png", "fields": {"vendor": "HAPPY SNACKS ENTERPRISE", "date": "20/03/2018", "total": "26.82"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005712038", "image_path": "images/X51005712038.png", "fields": {"vendor": "SWC ENTERPRISE SDN BHD", "date": "28/03/2018", "total": "30.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005715006", "image_path": "images/X51005715006.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719873", "image_path": "images/X51005719873.png", "fields": {"vendor": "CT281 - TEALIVE SHELL KEPONG OTTOGO ENTERPRISE", "date": "21/01/2018", "total": "RM8.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719874", "image_path": "images/X51005719874.png", "fields": {"vendor": "NADEJE PRESTIGE SDN BHD", "date": "2018/02/22", "total": "RM39.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719895", "image_path": "images/X51005719895.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719896", "image_path": "images/X51005719896.png", "fields": {"vendor": "THE STORE (MALAYSIA) SDN BHD", "date": "14-01-2018", "total": "35.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719898", "image_path": "images/X51005719898.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005719904", "image_path": "images/X51005719904.png", "fields": {"vendor": "YAM FRESH", "date": "2018-03-18", "total": "RM29.30"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005722668", "image_path": "images/X51005722668.png", "fields": {"vendor": "MY HAPPY PHARMACY PLT", "date": "01/02/2018", "total": "20.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724624", "image_path": "images/X51005724624.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724626", "image_path": "images/X51005724626.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005741929", "image_path": "images/X51005741929.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005741944", "image_path": "images/X51005741944.png", "fields": {"vendor": "BHPETROL SUBANG AIRPORT", "date": "18-01-2018", "total": "41.95"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005745187", "image_path": "images/X51005745187.png", "fields": {"vendor": "SLF CASH & CARRY", "date": "03/02/2018", "total": "21.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005745214", "image_path": "images/X51005745214.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "07-02-18", "total": "45.35"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005749912", "image_path": "images/X51005749912.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "28/03/18", "total": "38.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757282", "image_path": "images/X51005757282.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757292", "image_path": "images/X51005757292.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757304", "image_path": "images/X51005757304.png", "fields": {"vendor": "BAIFU (M) SDN BHD", "date": "20/03/2018", "total": "35.40"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005757323", "image_path": "images/X51005757323.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "26-03-18", "total": "28.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757346", "image_path": "images/X51005757346.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "23-03-18", "total": "26.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005763964", "image_path": "images/X51005763964.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005764154", "image_path": "images/X51005764154.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806678", "image_path": "images/X51005806678.png", "fields": {"vendor": "KAISON FURNISHING SDN BHD", "date": "29-01-18", "total": "7838.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806696", "image_path": "images/X51005806696.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806702", "image_path": "images/X51005806702.png", "fields": {"vendor": "SINNATHAMBY HOLDINGS SDN. BHD.", "date": "06/02/2018", "total": "13.50"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006008086", "image_path": "images/X51006008086.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "24/01/18", "total": "30.10"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006008095", "image_path": "images/X51006008095.png", "fields": {"vendor": "BOON SENG PAPER SDN BHD", "date": "19/03/2018", "total": "31.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008166", "image_path": "images/X51006008166.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006248253", "image_path": "images/X51006248253.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006311764", "image_path": "images/X51006311764.png", "fields": {"vendor": "TONYMOLY VIVA CITY", "date": "29/03/2018", "total": "39.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006311779", "image_path": "images/X51006311779.png", "fields": {"vendor": "ANZEL ADVERTISING (M) SDN BHD", "date": "27/03/2018", "total": "8.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006311780", "image_path": "images/X51006311780.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "15-03-18", "total": "119.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006327953", "image_path": "images/X51006327953.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006328913", "image_path": "images/X51006328913.png", "fields": {"vendor": "BEMED (SP) SDN BHD", "date": "02/JAN/2017", "total": "165.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006329395", "image_path": "images/X51006329395.png", "fields": {"vendor": "B & BEST RESTAURANT", "date": "10/02/2017", "total": "7.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006334770", "image_path": "images/X51006334770.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006334819", "image_path": "images/X51006334819.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006335547", "image_path": "images/X51006335547.png", "fields": {"vendor": "KING'S CONFECTIONERY S/B", "date": "02/02/17", "total": "7.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387812", "image_path": "images/X51006387812.png", "fields": {"vendor": "TIMES BOOKSTORES", "date": "23/04/2017", "total": "12.37"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387950", "image_path": "images/X51006387950.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387973", "image_path": "images/X51006387973.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006388066", "image_path": "images/X51006388066.png", "fields": {"vendor": "HERO DISTRIBUTION SDN BHD", "date": "17/05/17", "total": "41.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006393377", "image_path": "images/X51006393377.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "10-05-17", "total": "72.75"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006414392", "image_path": "images/X51006414392.png", "fields": {"vendor": "DI HUAN YA RESTAURANT", "date": "07/04/2018", "total": "35.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414429", "image_path": "images/X51006414429.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "02 APR 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414483", "image_path": "images/X51006414483.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "10 APR 2018", "total": "$7.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414600", "image_path": "images/X51006414600.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414636", "image_path": "images/X51006414636.png", "fields": {"vendor": "SELASIH EKSLUSIF SDN BHD", "date": "6/4/2018", "total": "270.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006414675", "image_path": "images/X51006414675.png", "fields": {"vendor": "DOMINO'S PIZZA", "date": "11/04/18", "total": "21.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414719", "image_path": "images/X51006414719.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "12/04/2018", "total": "4.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414728", "image_path": "images/X51006414728.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006441474", "image_path": "images/X51006441474.png", "fields": {"vendor": "TF VALUE-MART SDN BHD", "date": "19/05/18", "total": "52.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006466055", "image_path": "images/X51006466055.png", "fields": {"vendor": "CHECKERS HYPERMARKET SDN BHD (JALAN KLANG LAMA)", "date": "20180428", "total": "20.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006466056", "image_path": "images/X51006466056.png", "fields": {"vendor": "BERRY'S CAKE HOUSE", "date": "18/04/2018", "total": "11.25"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006466070", "image_path": "images/X51006466070.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006466778", "image_path": "images/X51006466778.png", "fields": {"vendor": "THE ROTI MAN BAKERY", "date": "04-05-2018", "total": "RM20.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006502533", "image_path": "images/X51006502533.png", "fields": {"vendor": "R&C VENTURE SDN BHD", "date": "19-04-2018", "total": "9.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006554833", "image_path": "images/X51006554833.png", "fields": {"vendor": "SUBANG HEALTHCARE SDN BHD", "date": "29/10/2017", "total": "28.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006555072", "image_path": "images/X51006555072.png", "fields": {"vendor": "DIGI TELECOMMUNICATIONS SDN BHD", "date": "13/10/2017", "total": "234.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006555125", "image_path": "images/X51006555125.png", "fields": {"vendor": "KHIAM AIK CHAN SDN BHD", "date": "25/09/2017", "total": "28.40"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006555780", "image_path": "images/X51006555780.png", "fields": {"vendor": "GARDENIA BAKERIES (KI ) SDN BHD", "date": "21/07/2017", "total": "33.05"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006555835", "image_path": "images/X51006555835.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556596", "image_path": "images/X51006556596.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "28/08/2017", "total": "41.44"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556658", "image_path": "images/X51006556658.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556732", "image_path": "images/X51006556732.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "05/08/2017", "total": "19.31"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556815", "image_path": "images/X51006556815.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "05/09/2017", "total": "54.15"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556821", "image_path": "images/X51006556821.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556851", "image_path": "images/X51006556851.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006557119", "image_path": "images/X51006557119.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "20/10/2017", "total": "14.79"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557169", "image_path": "images/X51006557169.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006557173", "image_path": "images/X51006557173.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557194", "image_path": "images/X51006557194.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557210", "image_path": "images/X51006557210.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "05/10/2017", "total": "51.42"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619346", "image_path": "images/X51006619346.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619545", "image_path": "images/X51006619545.png", "fields": {"vendor": "COSWAY (M) SDN BHD", "date": "(06/12/2016)", "total": "RM111.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619563", "image_path": "images/X51006619563.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "21-11-16", "total": "31.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619567", "image_path": "images/X51006619567.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619709", "image_path": "images/X51006619709.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "24-01-16", "total": "RM 57.40"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006619783", "image_path": "images/X51006619783.png", "fields": {"vendor": "FOUR QUARTERS SDN BHD", "date": "06/07/16", "total": "43.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619785", "image_path": "images/X51006619785.png", "fields": {"vendor": "ECOSWAY.COM SDN BHD", "date": "29/07/2016", "total": "RM78.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620161", "image_path": "images/X51006620161.png", "fields": {"vendor": "SIN THYE & COMPANY", "date": "28/02/2016", "total": "110.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620176", "image_path": "images/X51006620176.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "22-04-16", "total": "RM 12.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006714066", "image_path": "images/X51006714066.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006828199", "image_path": "images/X51006828199.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006828201", "image_path": "images/X51006828201.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006828217", "image_path": "images/X51006828217.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "14-08-17", "total": "14.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006857132", "image_path": "images/X51006857132.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006857660", "image_path": "images/X51006857660.png", "fields": {"vendor": "BECON STATIONER BECON ENTERPRISE SDN BHD", "date": "13-09-2017", "total": "247.55"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006912960", "image_path": "images/X51006912960.png", "fields": {"vendor": "DE MAXIMUM THAI EXPRESS SDN BHD", "date": "17/05/2018", "total": "30.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006912976", "image_path": "images/X51006912976.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913030", "image_path": "images/X51006913030.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "10 MAY 2018", "total": "$10.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913051", "image_path": "images/X51006913051.png", "fields": {"vendor": "THE TOAST F&B SDN BHD", "date": "11/05/2018", "total": "31.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913068", "image_path": "images/X51006913068.png", "fields": {"vendor": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "25/05/2018", "total": "11.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913073", "image_path": "images/X51006913073.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "27 MAY 2018", "total": "$10.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103641", "image_path": "images/X51007103641.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "19-04-18", "total": "RM 34.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103687", "image_path": "images/X51007103687.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007135247", "image_path": "images/X51007135247.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "07-02-17", "total": "37.45"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007225399", "image_path": "images/X51007225399.png", "fields": {"vendor": "ENW HARDWARE CENTRE (M) SDN. BHD.", "date": "14/04/2018", "total": "156.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007225417", "image_path": "images/X51007225417.png", "fields": {"vendor": "ENW HARDWARE CENTRE (M) SDN. BHD.", "date": "09/04/2018", "total": "51.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007225442", "image_path": "images/X51007225442.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "27-04-18", "total": "23.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231275", "image_path": "images/X51007231275.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339095", "image_path": "images/X51007339095.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "05/09/2017", "total": "14.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339097", "image_path": "images/X51007339097.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "10/04/2017", "total": "8.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339110", "image_path": "images/X51007339110.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "05/07/2017", "total": "2.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339114", "image_path": "images/X51007339114.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "14/12/2017", "total": "36.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339117", "image_path": "images/X51007339117.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "01/11/2017", "total": "33.50"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339120", "image_path": "images/X51007339120.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "18/11/2017", "total": "9.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339121", "image_path": "images/X51007339121.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339131", "image_path": "images/X51007339131.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "18/09/2017", "total": "12.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339133", "image_path": "images/X51007339133.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "27/10/2017", "total": "8.70"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339135", "image_path": "images/X51007339135.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "06/11/2017", "total": "8.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339136", "image_path": "images/X51007339136.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "28/12/2017", "total": "46.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339139", "image_path": "images/X51007339139.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "21/03/2017", "total": "10.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339157", "image_path": "images/X51007339157.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "19/07/2017", "total": "5.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339650", "image_path": "images/X51007339650.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "13/12/2017", "total": "24.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339651", "image_path": "images/X51007339651.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "29/12/2017", "total": "7.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339657", "image_path": "images/X51007339657.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "25/12/2017", "total": "2.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007419197", "image_path": "images/X51007419197.png", "fields": {"vendor": "MYNEWS RETAIL SB", "date": "28/06/2018", "total": "6.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007579725", "image_path": "images/X51007579725.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007579726", "image_path": "images/X51007579726.png", "fields": {"vendor": "RAPID RAIL SDN BHD", "date": "18/06/2018", "total": "RM 30.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846283", "image_path": "images/X51007846283.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846309", "image_path": "images/X51007846309.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "11 JUN 2018", "total": "RM6.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846310", "image_path": "images/X51007846310.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846370", "image_path": "images/X51007846370.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "16 JUN 2018", "total": "RM7.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846372", "image_path": "images/X51007846372.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846391", "image_path": "images/X51007846391.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "20 JUN 2018", "total": "RM8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008030563", "image_path": "images/X51008030563.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042777", "image_path": "images/X51008042777.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "26-05-2018", "total": "4.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042779", "image_path": "images/X51008042779.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042783", "image_path": "images/X51008042783.png", "fields": {"vendor": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "11/05/2018", "total": "18.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042792", "image_path": "images/X51008042792.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "06-05-2018", "total": "5.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008064061", "image_path": "images/X51008064061.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "03-05-18", "total": "69.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099041", "image_path": "images/X51008099041.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "30-06-2018", "total": "4.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099048", "image_path": "images/X51008099048.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "09-06-2018", "total": "4.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099049", "image_path": "images/X51008099049.png", "fields": {"vendor": "PAPPARICH BMC", "date": "15 JUN 18", "total": "17.22"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099054", "image_path": "images/X51008099054.png", "fields": {"vendor": "10 GRAM GOURMET SBN BHD", "date": "11-06-2018", "total": "15.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099083", "image_path": "images/X51008099083.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "04-06-2018", "total": "6.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099085", "image_path": "images/X51008099085.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "26-06-2018", "total": "4.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099089", "image_path": "images/X51008099089.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "20-06-2018", "total": "9.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099100", "image_path": "images/X51008099100.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008114281", "image_path": "images/X51008114281.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "04-06-18", "total": "23.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008114283", "image_path": "images/X51008114283.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "11-06-18", "total": "11.25"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008114284", "image_path": "images/X51008114284.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "25-06-18", "total": "17.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008123446", "image_path": "images/X51008123446.png", "fields": {"vendor": "DION REALTIES SDN BHD", "date": "30/05/18", "total": "5.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008123476", "image_path": "images/X51008123476.png", "fields": {"vendor": "DION REALTIES SDN BHD", "date": "25/06/18", "total": "5.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008142032", "image_path": "images/X51008142032.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "28-05-2018", "total": "112.35"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008142060", "image_path": "images/X51008142060.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "26/05/2018", "total": "121.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008142061", "image_path": "images/X51008142061.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "03/05/2018", "total": "178.08"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008142062", "image_path": "images/X51008142062.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "02/05/2018", "total": "361.46"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008142065", "image_path": "images/X51008142065.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "23/05/2018", "total": "162.71"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164510", "image_path": "images/X51008164510.png", "fields": {"vendor": "OCEAN LC PACKAGING ENTERPRISE", "date": "27/06/2018", "total": "RM152.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164997", "image_path": "images/X51008164997.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "15-06-2018", "total": "148.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164999", "image_path": "images/X51008164999.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "23-06-2018", "total": "179.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51009008095", "image_path": "images/X51009008095.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X00016469619", "image_path": "images/X00016469619.png", "fields": {"vendor": "INDAH GIFT & HOME DECO", "date": "19/10/2018", "total": "60.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X00016469620", "image_path": "images/X00016469620.png", "fields": {"vendor": "MR D.I.Y. (JOHOR) SDN BHD", "date": "12-01-19", "total": "33.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X00016469669", "image_path": "images/X00016469669.png", "fields": {"vendor": "ABC HO TRADING", "date": "09/01/2019", "total": "31.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X00016469676", "image_path": "images/X00016469676.png", "fields": {"vendor": "S.H.H. MOTOR (SUNGAI RENGIT) SDN. BHD.", "date": "23-01-2019", "total": "20.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005230616", "image_path": "images/X51005230616.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005230657", "image_path": "images/X51005230657.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005268275", "image_path": "images/X51005268275.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005268408", "image_path": "images/X51005268408.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005288570", "image_path": "images/X51005288570.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005337872", "image_path": "images/X51005337872.png", "fields": {"vendor": "SYL ROASTED DELIGHTS SDN. BHD.", "date": "06/03/2018", "total": "54.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005337877", "image_path": "images/X51005337877.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005361883", "image_path": "images/X51005361883.png", "fields": {"vendor": "TEO HENG STATIONERY & BOOKS", "date": "18/01/2018", "total": "4.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005361898", "image_path": "images/X51005361898.png", "fields": {"vendor": "TEO HENG STATIONERY & BOOKS", "date": "15/01/2018", "total": "55.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433514", "image_path": "images/X51005433514.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "03 MAR 2018", "total": "$8.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433533", "image_path": "images/X51005433533.png", "fields": {"vendor": "PERNIAGAAN ZHENG HUI", "date": "09/03/2018", "total": "332.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433543", "image_path": "images/X51005433543.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433552", "image_path": "images/X51005433552.png", "fields": {"vendor": "WARAKUYA PERMAS CITY SDN BHD", "date": "10/03/2018", "total": "57.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005433556", "image_path": "images/X51005433556.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005442361", "image_path": "images/X51005442361.png", "fields": {"vendor": "TIMELESS KITCHENETTE SDN BHD", "date": "2018-03-23", "total": "593.10"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005442366", "image_path": "images/X51005442366.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442382", "image_path": "images/X51005442382.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005442397", "image_path": "images/X51005442397.png", "fields": {"vendor": "TRIPLE SIX POINT ENTERPRISE 666", "date": "25-03-2018", "total": "7.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005447839", "image_path": "images/X51005447839.png", "fields": {"vendor": "RESTAURANT JIAWEI JIAWEI HOUSE", "date": "9/3/2018", "total": "65.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005447842", "image_path": "images/X51005447842.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005447848", "image_path": "images/X51005447848.png", "fields": {"vendor": "LIAN CHI PU TIAN VEGETARIAN RESTAURANT SDN BHD", "date": "06/01/18", "total": "53.55"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005447851", "image_path": "images/X51005447851.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005447853", "image_path": "images/X51005447853.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "05-02-18", "total": "141.50"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005447860", "image_path": "images/X51005447860.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "19/02/2018", "total": "17.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005453729", "image_path": "images/X51005453729.png", "fields": {"vendor": "LIAN HING STATIONERY SDN BHD", "date": "27/03/2018", "total": "79.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568829", "image_path": "images/X51005568829.png", "fields": {"vendor": "THAI DELICIOUS RESTAURANT", "date": "02/02/2017", "total": "92.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568866", "image_path": "images/X51005568866.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005568884", "image_path": "images/X51005568884.png", "fields": {"vendor": "MR. D.I.Y. SDN BHD", "date": "24-11-17", "total": "RM 3.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568911", "image_path": "images/X51005568911.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "08-03-17", "total": "37.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005568914", "image_path": "images/X51005568914.png", "fields": {"vendor": "IKANO HANDEL SDN BHD", "date": "09/08/17", "total": "99.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005577191", "image_path": "images/X51005577191.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005577192", "image_path": "images/X51005577192.png", "fields": {"vendor": "FY EAGLE ENTERPRISE", "date": "04/12/2017", "total": "7.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005587267", "image_path": "images/X51005587267.png", "fields": {"vendor": "TRI SHAAS SDN BHD", "date": "4/02/2017", "total": "85.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005605286", "image_path": "images/X51005605286.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "09/02/2018", "total": "5.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005605295", "image_path": "images/X51005605295.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005621482", "image_path": "images/X51005621482.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005663277", "image_path": "images/X51005663277.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "02/12/2017", "total": "29.68"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005675095", "image_path": "images/X51005675095.png", "fields": {"vendor": "SUN VICTORY SDN BHD", "date": "14/01/2018", "total": "RM4.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005675099", "image_path": "images/X51005675099.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676534", "image_path": "images/X51005676534.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676537", "image_path": "images/X51005676537.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676541", "image_path": "images/X51005676541.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "03/01/2018", "total": "94.87"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005676544", "image_path": "images/X51005676544.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "02/01/2018", "total": "2.12"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676545", "image_path": "images/X51005676545.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "13/01/2018", "total": "6.36"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005676546", "image_path": "images/X51005676546.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "11/01/2018", "total": "21.20"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005677331", "image_path": "images/X51005677331.png", "fields": {"vendor": "SYARIKAT PERNIAGAAN GIN KEE", "date": "03/02/2018", "total": "60.95"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005677337", "image_path": "images/X51005677337.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X510056849111", "image_path": "images/X510056849111.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005685355", "image_path": "images/X51005685355.png", "fields": {"vendor": "RESTORAN IBRAHIM MAJU SB", "date": "19/03/2018", "total": "5.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005705727", "image_path": "images/X51005705727.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005705729", "image_path": "images/X51005705729.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005711402", "image_path": "images/X51005711402.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005711453", "image_path": "images/X51005711453.png", "fields": {"vendor": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "10/03/2018", "total": "8.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005712017", "image_path": "images/X51005712017.png", "fields": {"vendor": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "18/03/2018", "total": "13.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719864", "image_path": "images/X51005719864.png", "fields": {"vendor": "FUN N CHEER (MALURI)", "date": "05/01/2018", "total": "29.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719905", "image_path": "images/X51005719905.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005719912", "image_path": "images/X51005719912.png", "fields": {"vendor": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "04/03/18", "total": "12.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724554", "image_path": "images/X51005724554.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "28/02/2018", "total": "101.76"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005724627", "image_path": "images/X51005724627.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "31/03/2018", "total": "174.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005745190", "image_path": "images/X51005745190.png", "fields": {"vendor": "SUPER SEVEN CASH & CARRY SDN BHD", "date": "12-02-2018", "total": "RM367.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005745213", "image_path": "images/X51005745213.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005745298", "image_path": "images/X51005745298.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005746206", "image_path": "images/X51005746206.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005749895", "image_path": "images/X51005749895.png", "fields": {"vendor": "MR. D. I. Y. (M) SDN BHD", "date": "02-03-18", "total": "71.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757220", "image_path": "images/X51005757220.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757233", "image_path": "images/X51005757233.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757243", "image_path": "images/X51005757243.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "11/03/18", "total": "5.75"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005757248", "image_path": "images/X51005757248.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "12/03/2018", "total": "42.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757324", "image_path": "images/X51005757324.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "25-03-18", "total": "50.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005757349", "image_path": "images/X51005757349.png", "fields": {"vendor": "GOLDEN KEY MAKER", "date": "24-MAR-2018", "total": "21.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51005764161", "image_path": "images/X51005764161.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51005806685", "image_path": "images/X51005806685.png", "fields": {"vendor": "ADVANCO COMPANY", "date": "17/01/2018", "total": "29.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008073", "image_path": "images/X51006008073.png", "fields": {"vendor": "PRINT EXPERT SDN BHD", "date": "12/01/2018", "total": "100.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008082", "image_path": "images/X51006008082.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008089", "image_path": "images/X51006008089.png", "fields": {"vendor": "POPULAR BOOK CO. (M) SDN BHD", "date": "27/02/18", "total": "41.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008105", "image_path": "images/X51006008105.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006008206", "image_path": "images/X51006008206.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006327960", "image_path": "images/X51006327960.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006328919", "image_path": "images/X51006328919.png", "fields": {"vendor": "B & BEST RESTAURANT", "date": "10/02/2017", "total": "7.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006329183", "image_path": "images/X51006329183.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006329388", "image_path": "images/X51006329388.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006334741", "image_path": "images/X51006334741.png", "fields": {"vendor": "SEGI CASH & CARRY SDN.BHD", "date": "04 JAN 2017", "total": "20.05"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006335552", "image_path": "images/X51006335552.png", "fields": {"vendor": "YONG SOON FATT S/B", "date": "6/2/2017", "total": "758.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006335818", "image_path": "images/X51006335818.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006349086", "image_path": "images/X51006349086.png", "fields": {"vendor": "AMPANG 210 FIRST CITY PARKING SDN BHD", "date": "16/04/2018", "total": "RM7.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006350737", "image_path": "images/X51006350737.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387737", "image_path": "images/X51006387737.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006387932", "image_path": "images/X51006387932.png", "fields": {"vendor": "BILLION SIX ENTERPRISE", "date": "04/05/2017", "total": "12.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006388044", "image_path": "images/X51006388044.png", "fields": {"vendor": "PERNIAGAAN RIANG RIA", "date": "10-05-2017", "total": "22.60"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006388065", "image_path": "images/X51006388065.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "21-05-17", "total": "20.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006388069", "image_path": "images/X51006388069.png", "fields": {"vendor": "SEGI CASH & CARRY SDN. BHD.", "date": "25 MAY 2017", "total": "118.35"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006389963", "image_path": "images/X51006389963.png", "fields": {"vendor": "ELKEN SERVICE SDN BHD", "date": "10 OCT 2017", "total": "250.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006392122", "image_path": "images/X51006392122.png", "fields": {"vendor": "FIVE STAR CASH & CARRY", "date": "19/06/17", "total": "45.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006401723", "image_path": "images/X51006401723.png", "fields": {"vendor": "S&Y STATIONERY", "date": "05-JAN-2017", "total": "72.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006401977", "image_path": "images/X51006401977.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006414512", "image_path": "images/X51006414512.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414519", "image_path": "images/X51006414519.png", "fields": {"vendor": "HASHA PETROKIOSK", "date": "06/04/2018", "total": "50.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414532", "image_path": "images/X51006414532.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414533", "image_path": "images/X51006414533.png", "fields": {"vendor": "BHPETROL PERMAS JAYA 2", "date": "10-04-2018", "total": "50.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414599", "image_path": "images/X51006414599.png", "fields": {"vendor": "LAVENDER CONFECTIONERY & BAKERY S/B", "date": "14/04/2018", "total": "12.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414638", "image_path": "images/X51006414638.png", "fields": {"vendor": "PASAR MINI JIN SENG", "date": "15/04/18", "total": "44.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414671", "image_path": "images/X51006414671.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "19 APR 2018", "total": "$9.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414680", "image_path": "images/X51006414680.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "18/04/2018", "total": "1.75"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414712", "image_path": "images/X51006414712.png", "fields": {"vendor": "DOMINO'S PIZZA", "date": "28/04/18", "total": "39.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006414715", "image_path": "images/X51006414715.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006414720", "image_path": "images/X51006414720.png", "fields": {"vendor": "PASARAYA JALAL SDN BHD", "date": "20/04/2018", "total": "6.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006438346", "image_path": "images/X51006438346.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006466062", "image_path": "images/X51006466062.png", "fields": {"vendor": "WESTERN EASTERN ST TIONERY SDN. BHD", "date": "16-04-2018", "total": "RM5.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006502531", "image_path": "images/X51006502531.png", "fields": {"vendor": "FAMILYMART", "date": "16/04/2018", "total": "18.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006502540", "image_path": "images/X51006502540.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006555570", "image_path": "images/X51006555570.png", "fields": {"vendor": "SUBANG HEALTHCARE SDN BHD", "date": "11/08/2017", "total": "78.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006555784", "image_path": "images/X51006555784.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "30/08/2017", "total": "53.14"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006555818", "image_path": "images/X51006555818.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "24/07/2017", "total": "27.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556591", "image_path": "images/X51006556591.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "25/08/2017", "total": "36.36"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556603", "image_path": "images/X51006556603.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006556604", "image_path": "images/X51006556604.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "24/08/2017", "total": "39.78"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556610", "image_path": "images/X51006556610.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556648", "image_path": "images/X51006556648.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556650", "image_path": "images/X51006556650.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "19/08/2017", "total": "50.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556726", "image_path": "images/X51006556726.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "06/08/2017", "total": "68.41"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006556806", "image_path": "images/X51006556806.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556808", "image_path": "images/X51006556808.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556810", "image_path": "images/X51006556810.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556812", "image_path": "images/X51006556812.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556827", "image_path": "images/X51006556827.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556828", "image_path": "images/X51006556828.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "25/09/2017", "total": "36.55"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556829", "image_path": "images/X51006556829.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556830", "image_path": "images/X51006556830.png", "fields": {"vendor": "PINGHWAI TRADING SDN BHD", "date": "23/09/2017", "total": "1,007.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556838", "image_path": "images/X51006556838.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "19/09/2017", "total": "22.58"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556840", "image_path": "images/X51006556840.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "17/09/2017", "total": "40.18"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556841", "image_path": "images/X51006556841.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "16/09/2017", "total": "3.21"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006556865", "image_path": "images/X51006556865.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006557117", "image_path": "images/X51006557117.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "30/10/2017", "total": "62.60"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006557184", "image_path": "images/X51006557184.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "19/10/2017", "total": "68.63"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557188", "image_path": "images/X51006557188.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "15/10/2017", "total": "23.56"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557195", "image_path": "images/X51006557195.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "12/10/2017", "total": "59.54"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006557507", "image_path": "images/X51006557507.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006557508", "image_path": "images/X51006557508.png", "fields": {"vendor": "GARDENIA BAKERIES (KL) SDN BHD", "date": "26/10/2017", "total": "54.19"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619342", "image_path": "images/X51006619342.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "17-04-16", "total": "RM 3.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619345", "image_path": "images/X51006619345.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619507", "image_path": "images/X51006619507.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619561", "image_path": "images/X51006619561.png", "fields": {"vendor": "GREEN LANE PHARMACY SDN BHD", "date": "12/13/2016", "total": "180.10"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619764", "image_path": "images/X51006619764.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619780", "image_path": "images/X51006619780.png", "fields": {"vendor": "YAM FRESH", "date": "2016-07-31", "total": "RM8.35"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619784", "image_path": "images/X51006619784.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619863", "image_path": "images/X51006619863.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006619869", "image_path": "images/X51006619869.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620182", "image_path": "images/X51006620182.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006620189", "image_path": "images/X51006620189.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "11-05-16", "total": "177.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620190", "image_path": "images/X51006620190.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "22-05-16", "total": "RM 21.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006620191", "image_path": "images/X51006620191.png", "fields": {"vendor": "BEST DENKI MALAYSIA", "date": "01/05/16", "total": "89.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006647933", "image_path": "images/X51006647933.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006713996", "image_path": "images/X51006713996.png", "fields": {"vendor": "SKCA HARDWARE & TIMBER SDN. BHD.", "date": "01-NOV-2017", "total": "142.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006714065", "image_path": "images/X51006714065.png", "fields": {"vendor": "ANN GIAP TRADING SDN BHD", "date": "30-09-2017", "total": "66.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006828200", "image_path": "images/X51006828200.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006857126", "image_path": "images/X51006857126.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913019", "image_path": "images/X51006913019.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "11/05/2018", "total": "476.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913023", "image_path": "images/X51006913023.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "16 MAY 2018", "total": "$8.20"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51006913031", "image_path": "images/X51006913031.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "09 MAY 2018", "total": "$6.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913061", "image_path": "images/X51006913061.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51006913074", "image_path": "images/X51006913074.png", "fields": {"vendor": "DOMINO'S PIZZA TAMAN UNIVERSITI", "date": "08/05/18", "total": "6.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103597", "image_path": "images/X51007103597.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007103639", "image_path": "images/X51007103639.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "19-04-18", "total": "RM 15.40"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007103688", "image_path": "images/X51007103688.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "27-04-18", "total": "38.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007103702", "image_path": "images/X51007103702.png", "fields": {"vendor": "MR. D.I.Y. (M) SDN BHD", "date": "30-04-18", "total": "5.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231361", "image_path": "images/X51007231361.png", "fields": {"vendor": "DIMILIKI OLEH : DOVE HOLDINGS SDN BHD", "date": "26/05/2018", "total": "164.80"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007231364", "image_path": "images/X51007231364.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007231370", "image_path": "images/X51007231370.png", "fields": {"vendor": "THE MARCO POLO KITCH BUKIT INDAH", "date": "06/05/2018", "total": "15.15"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339098", "image_path": "images/X51007339098.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "18/04/2017", "total": "8.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339107", "image_path": "images/X51007339107.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "04/04/2017", "total": "14.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007339116", "image_path": "images/X51007339116.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339118", "image_path": "images/X51007339118.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "07/11/2017", "total": "2.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339125", "image_path": "images/X51007339125.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339127", "image_path": "images/X51007339127.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339132", "image_path": "images/X51007339132.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "06/09/2017", "total": "8.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339161", "image_path": "images/X51007339161.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339165", "image_path": "images/X51007339165.png", "fields": {"vendor": "SANYU STATIONERY SHOP", "date": "29/11/2017", "total": "33.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339638", "image_path": "images/X51007339638.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339639", "image_path": "images/X51007339639.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "13/07/2017", "total": "4.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339642", "image_path": "images/X51007339642.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "28/09/2017", "total": "14.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339648", "image_path": "images/X51007339648.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "12/09/2017", "total": "30.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007339653", "image_path": "images/X51007339653.png", "fields": {"vendor": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD", "date": "15/09/2017", "total": "24.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007579714", "image_path": "images/X51007579714.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007843145", "image_path": "images/X51007843145.png", "fields": {"vendor": "ESJAY FUEL ENTERPRISE", "date": "30-06-2018", "total": "50.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846270", "image_path": "images/X51007846270.png", "fields": {"vendor": "MOONLIGHT CAKE HOUSE SDN BHD", "date": "04/06/2018", "total": "RM21.85"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846282", "image_path": "images/X51007846282.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846326", "image_path": "images/X51007846326.png", "fields": {"vendor": "LEMON TREE RESTAURANT JTJ FOODS SDN BHD", "date": "6/1/2018", "total": "10.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846357", "image_path": "images/X51007846357.png", "fields": {"vendor": "KEDAI RUNCIT ZBH", "date": "01/06/2018", "total": "RM43.40"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51007846366", "image_path": "images/X51007846366.png", "fields": {"vendor": "AEON CO. (M) BHD", "date": "12/06/2018", "total": "38.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846371", "image_path": "images/X51007846371.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846393", "image_path": "images/X51007846393.png", "fields": {"vendor": "MOONLIGHT CAKE HOUSE SDN BHD", "date": "20/06/2018", "total": "RM14.20"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846398", "image_path": "images/X51007846398.png", "fields": {"vendor": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "22 JUN 2018", "total": "RM8.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846403", "image_path": "images/X51007846403.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51007846410", "image_path": "images/X51007846410.png", "fields": {"vendor": "IDEAL MENU GROUP SDN BHD", "date": "10/06/2018", "total": "12.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008042791", "image_path": "images/X51008042791.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "06-05-2018", "total": "2.40"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099043", "image_path": "images/X51008099043.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "23-06-2018", "total": "4.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099046", "image_path": "images/X51008099046.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "12-06-2018", "total": "4.60"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099073", "image_path": "images/X51008099073.png", "fields": {"vendor": "PROSPER NIAGA", "date": "26/06/18", "total": "100.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008099081", "image_path": "images/X51008099081.png", "fields": {"vendor": "RESTORAN WAN SHENG", "date": "01-06-2018", "total": "4.80"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008099088", "image_path": "images/X51008099088.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008114216", "image_path": "images/X51008114216.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "15-06-18", "total": "8.95"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008114217", "image_path": "images/X51008114217.png", "fields": {"vendor": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "30-06-18", "total": "27.25"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008114266", "image_path": "images/X51008114266.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "13-05-18", "total": "22.90"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008123447", "image_path": "images/X51008123447.png", "fields": {"vendor": "DION REALTIES SDN BHD", "date": "28/05/18", "total": "5.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008123450", "image_path": "images/X51008123450.png", "fields": {"vendor": "SANJUNG REALITI SDN. BHD.", "date": "27/06/18", "total": "1.50"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008123451", "image_path": "images/X51008123451.png", "fields": {"vendor": "C W KHOO HARDWARE SDN BHD", "date": "11/06/2018", "total": "48.00"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008142005", "image_path": "images/X51008142005.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "28-04-2018", "total": "65.70"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008142038", "image_path": "images/X51008142038.png", "fields": {"vendor": "99 SPEED MART S/B", "date": "28-01-18", "total": "27.90"}, "label": {"is_forged": 1, "fraud_type": "forged"}}
+{"id": "X51008142058", "image_path": "images/X51008142058.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "20/04/2018", "total": "87.45"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008142059", "image_path": "images/X51008142059.png", "fields": {"vendor": "KEDAI PAPAN YEW CHUAN", "date": "17/04/2018", "total": "190.80"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008145504", "image_path": "images/X51008145504.png", "fields": {"vendor": "AMTECH ELECTRICAL SUPPLIES", "date": "27/06/18", "total": "136.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008145505", "image_path": "images/X51008145505.png", "fields": {"vendor": "KT WONG TRADING", "date": "09/06/2018", "total": "489.30"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51008164991", "image_path": "images/X51008164991.png", "fields": {"vendor": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "13-06-2018", "total": "35.00"}, "label": {"is_forged": 0, "fraud_type": "none"}}
+{"id": "X51009008091", "image_path": "images/X51009008091.png", "fields": {"vendor": null, "date": null, "total": null}, "label": {"is_forged": 0, "fraud_type": "none"}}
